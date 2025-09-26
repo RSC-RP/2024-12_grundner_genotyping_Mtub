@@ -1,0 +1,7 @@
+name: nextflow
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - nextflow=24.04.4
+  - graphviz

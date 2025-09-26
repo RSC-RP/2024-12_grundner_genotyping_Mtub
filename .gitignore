@@ -1,0 +1,13 @@
+resources/*.fasta
+resources/*.fai
+resources/*.dict
+resources/bwa
+resources/bowtie
+*.bam
+*.bai
+*.vcf
+*.gz
+*.tbi
+.nextflow*
+.Rproj.user
+.Rhistory
